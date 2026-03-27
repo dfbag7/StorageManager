@@ -1,0 +1,12 @@
+{
+  "storages": {
+    "default": {
+      "type":  "",
+      "secretKey": "",
+      "accessKey": "",
+      "bucketName": "",
+      "prefix": "",
+      "endpoint": ""
+    }
+  }
+}
